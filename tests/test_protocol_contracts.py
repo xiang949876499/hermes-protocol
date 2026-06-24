@@ -30,3 +30,10 @@ def test_gateway_module_does_not_generate_discovery_payloads():
     assert hasattr(gateway, "DiscoveryPayloadModel")
     assert not hasattr(gateway, "discovery_payload")
     assert not hasattr(gateway, "build_discovery_payload")
+
+
+def test_memory_store_declares_key_value_contract():
+    from hermes_protocol import MemoryStore
+
+    for method_name in ["store", "retrieve", "search", "delete", "list_keys", "get", "set"]:
+        assert hasattr(MemoryStore, method_name)
