@@ -1,6 +1,6 @@
-# hermes-protocol
+# lodestar-protocol
 
-Pure protocol definitions for Hermes.
+Pure protocol definitions for Lodestar Runtime.
 
 This package contains interfaces, data models, enums, and schema-shaped
 types only. It intentionally does not include runtime behavior, LLM calls,
